@@ -1,0 +1,40 @@
+{
+  "2026-2027": [    
+    {
+      "authors": "Aljaz Sovic, Diego García Reaza, José Ángel Rodríguez Leija, Ana Paula Sánchez Rodríguez",
+      "title": "Task and Motion Planning for Maze Navigation with Fast Downward and Gymnasium",
+      "paper": "papers/2026-2027/rp_2.pdf",
+      "poster": "posters/2026-2027/rp_2.pdf"
+    },
+    {
+      "authors": "Emili Hari Naydenova, Reyhaneh Tarighati Tabesh, Yue (Elisa) Liu Chen, Rocío Guillén Manzano, Sara Kojic",
+      "title": "Probabilistic Planning for Optimal Trade Execution",
+      "paper": "papers/2026-2027/rp_3.pdf",
+      "poster": "posters/2026-2027/rp_3.pdf"
+    },
+    {
+      "authors": "Ehsan Ahmadpour, Marcos Barbosa, Mª Beatriz Galvão, Balázs Molnár",
+      "title": "Critical review on planning and foundation models applied to lunar mission planning",
+      "paper": "papers/2026-2027/rp_4.pdf",
+      "poster": "posters/2026-2027/rp_4.pdf"
+    },
+    {
+      "authors": "Caspar Schlageter, Frida Sofía Sosa, Seif Salama, Mateo Pozo, Nikita Bogdanov",
+      "title": "Do LLM-Written Planning Heuristics Know About Dead Ends?",
+      "paper": "papers/2026-2027/rp_5.pdf",
+      "poster": "posters/2026-2027/rp_5.pdf"
+    },
+    {
+      "authors": "Arshita Medhi, Ittehad Saleh Chowdhury, Jan Federico Coscolluela IV, Sama Mazzawi, Summy Farfan",
+      "title": "Learning Corrections to LLM-Generated Heuristics for Classical Planning with Reinforcement Learning",
+      "paper": "papers/2026-2027/rp_6.pdf",
+      "poster": "posters/2026-2027/rp_6.pdf"
+    },
+    {
+      "authors": "Kamel Brouthen, Tomi Bozak, Ruben Ferreira, David Wünsch, Jakob Nunnendorf",
+      "title": "AlphaZero-Style Planning Under Determinism, Stochasticity and Partial Observability: A Connect Four Benchmark",
+      "paper": "papers/2026-2027/rp_8.pdf",
+      "poster": "posters/2026-2027/rp_8.pdf"
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autonomous Systems</title>  
+  <style>
+    :root {
+      --upf-red: #c8102e;
+      --upf-red-dark: #9e0b23;
+      --ink: #1f2428;
+      --muted: #586069;
+      --bg: #ffffff;
+      --surface: #f7f8f9;
+      --border: #dfe3e8;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.5;
+    }
+
+    header {
+      border-bottom: 3px solid var(--upf-red);
+      background: var(--bg);
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 1.25rem;
+    }
+
+    .logos {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .logos img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .subject-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .subject-brand svg {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    h1 .title-logo {
+      height: 1.45em;
+      width: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .subtitle {
+      margin: 0.2rem 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .toolbar {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin: 1.5rem 0 1rem;
+    }
+
+    label {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    select {
+      padding: 0.45rem 0.7rem;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 0.95rem;
+    }
+
+    .project-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .project-item {
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .project-title {
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+
+    .project-authors {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    
+    project-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .project-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      white-space: nowrap;
+      color: var(--upf-red);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .project-links svg {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+    }
+
+    footer {
+      margin-top: 3rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    footer .container {
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    footer a {
+      color: var(--upf-red);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+    
+    footer .logos {
+      margin-bottom: 0;
+    }
+
+    footer .logos a {
+      display: inline-flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    footer .logos img:hover {
+      opacity: 0.85;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <!-- <div class="logos">
+        <img src="assets/emai_logo.png" alt="EMAI logo" />
+        <img src="assets/upf_logo.png" alt="Universitat Pompeu Fabra logo" />
+        <img src="assets/eu_logo.jpg" alt="European Union logo" />
+      </div> -->
+
+      <div class="subject-brand">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+			<rect x="4" y="4" width="40" height="40" rx="8" fill="#c8102e"/>
+			<line x1="24" y1="10" x2="24" y2="15" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+			<circle cx="24" cy="9.5" r="2" fill="#ffffff"/>
+			<rect x="13" y="15" width="22" height="19" rx="4" fill="#ffffff"/>
+			<circle cx="19.5" cy="23.5" r="2.5" fill="#c8102e"/>
+			<circle cx="28.5" cy="23.5" r="2.5" fill="#c8102e"/>
+			<line x1="18.5" y1="29.5" x2="29.5" y2="29.5" stroke="#c8102e" stroke-width="2.5" stroke-linecap="round"/>
+			<line x1="9.5" y1="24.5" x2="13" y2="24.5" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+			<line x1="35" y1="24.5" x2="38.5" y2="24.5" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+		</svg>
+        <div>
+          <h1>Autonomous Systems</h1>
+          <p class="subtitle">Erasmus Mundus Joint Master in Artificial Intelligence @ Universitat Pompeu Fabra</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <label for="yearSelect">Academic year:</label>
+      <select id="yearSelect"></select>
+    </div>
+
+    <ul id="projectList" class="project-list"></ul>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="logos">
+        <a href="https://www.upf.edu" target="_blank" rel="noopener">
+          <img src="assets/upf_logo.png" alt="Universitat Pompeu Fabra logo" />
+        </a>
+        <a href="https://www.emai-master.eu" target="_blank" rel="noopener">
+          <img src="assets/emai_logo.png" alt="EMAI logo" />
+        </a>
+        <img src="assets/eu_logo.jpg" alt="European Union logo" />
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const listEl = document.getElementById("projectList");
+    const yearSelect = document.getElementById("yearSelect");
+    let dataByYear = {};
+
+    function renderYear(year) {
+      const items = dataByYear[year] || [];
+      listEl.innerHTML = "";
+
+      if (items.length === 0) {
+        listEl.innerHTML = '<li class="project-item"><span class="project-authors">No entries for this academic year.</span></li>';
+        return;
+      }
+
+      const paperIcon = `
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M4 1.5h5.5L13 5v9.5H4z" />
+          <path d="M9.5 1.5V5H13" />
+          <path d="M6 8.5h5M6 11.2h3.5" />
+        </svg>`;
+
+      const posterIcon = `
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <rect x="2" y="2" width="12" height="12" rx="1" />
+          <path d="M4.5 11l2.5-3 2 2 1.5-1.8 2 2.8" />
+          <circle cx="5.5" cy="5.5" r="1" fill="currentColor" stroke="none" />
+        </svg>`;
+
+      const toHref = (path) => (path ? encodeURI(path.trim()) : "");
+
+      for (const item of items) {
+        const li = document.createElement("li");
+        li.className = "project-item";
+
+        const paperLink = item.paper
+          ? `<a href="data/${toHref(item.paper)}" target="_blank" rel="noopener" title="Short paper" aria-label="Short paper">${paperIcon}Paper</a>`
+          : "";
+          
+        const posterLink = item.poster
+          ? `<a href="data/${toHref(item.poster)}" target="_blank" rel="noopener" title="Poster" aria-label="Poster">${posterIcon}Poster</a>`
+          : "";
+
+        li.innerHTML = `
+          <span class="project-title">${item.title}</span>
+          <span class="project-authors">${item.authors}</span>
+          <span class="project-links">${paperLink} ${posterLink}</span>
+        `;
+        listEl.appendChild(li);
+      }
+    }
+
+    fetch("./data/projects.json")
+      .then((res) => res.json())
+      .then((data) => {
+        dataByYear = data;
+        const years = Object.keys(data).sort().reverse();
+
+        for (const year of years) {
+          const option = document.createElement("option");
+          option.value = year;
+          option.textContent = year;
+          yearSelect.appendChild(option);
+        }
+
+        if (years.length > 0) {
+          renderYear(years[0]);
+        }
+      })
+      .catch(() => {
+        listEl.innerHTML = '<li class="project-item"><span class="project-authors">Unable to load data/projects.json.</span></li>';
+      });
+
+    yearSelect.addEventListener("change", (e) => renderYear(e.target.value));
+  </script>
+</body>
+</html>
